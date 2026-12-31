@@ -2,7 +2,8 @@
 // CMManager: the stack of open menus.
 // Copyright (c) 2026, EGO-CREATIONS
 //=============================================================================
-class CMManager extends CMObject;
+class CMManager extends CMObject
+	transient;
 
 var CMMenu Stack[8];
 var int Depth;

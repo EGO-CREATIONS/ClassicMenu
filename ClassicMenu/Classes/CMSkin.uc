@@ -2,9 +2,11 @@
 // CMSkin: everything about the look. Settings are read from the ini file of the package.
 // For components that look different, derive from it, override the Draw
 // functions and set SkinName of the console to the new skin.
+// Declare it transient as well, or it ends up in saved games.
 // Copyright (c) 2026, EGO-CREATIONS
 //=============================================================================
 class CMSkin extends CMObject
+	transient
 	config(ClassicMenu);
 
 #exec TEXTURE IMPORT NAME=CMWhite FILE=Textures\CMWhite.pcx MIPS=OFF
